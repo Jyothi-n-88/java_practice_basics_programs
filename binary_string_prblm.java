@@ -1,4 +1,6 @@
 //Print all binary strings of length n without consecutive 1's
+//Time complexity: O(2^n) as we are generating all possible binary strings of length n
+//Space complexity: O(n) as we are using recursion and the maximum depth of the recursion tree will be n
 class binary_string_prblm
 {
     public static void printBinaryStringsHelper(int n ,  int lastDigit, String str)
