@@ -2,7 +2,7 @@
  You are given a target value to search. If found in the array return its index, otherwise return -1. 
 You may assume no duplicate exists in the array. Your algorithm's runtime complexity must be in the order of O(log n).*/
 //Solve it by using a modified binary search algorithm(Recursive).
-
+//Time Complexity: O(log n), Space Complexity: O(log n)
 class search_rotated_sorted_array_recursive
 {
     public int binarySearch(int[] nums, int target, int si, int ei) {
@@ -36,7 +36,7 @@ class search_rotated_sorted_array_recursive
     public static void main(String[] args) {
         search_rotated_sorted_array_recursive search = new search_rotated_sorted_array_recursive();
         int[] nums = {4, 5, 6, 7, 0, 1, 2};
-        int target = 0;
+        int target = 1;
         int index = search.binarySearch(nums, target, 0, nums.length - 1);
         System.out.println("Index of target " + target + ": " + index);
     }
